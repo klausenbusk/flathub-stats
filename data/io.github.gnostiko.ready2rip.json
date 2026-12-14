@@ -1,1 +1,1 @@
-{"ref": "io.github.gnostiko.ready2rip", "stats": [{"date": "2026/12/11", "arches": {"aarch64": [1, 0], "x86_64": [34, 6]}}, {"date": "2026/12/12", "arches": {"x86_64": [48, 14]}}]}
+{"ref": "io.github.gnostiko.ready2rip", "stats": [{"date": "2026/12/11", "arches": {"aarch64": [1, 0], "x86_64": [34, 6]}}, {"date": "2026/12/12", "arches": {"x86_64": [48, 14]}}, {"date": "2026/12/13", "arches": {"x86_64": [59, 22]}}]}
