@@ -1,1 +1,1 @@
-{"ref": "org.wizardchat.WizardChat", "stats": [{"date": "2026/12/23", "arches": {"x86_64": [2, 0]}}, {"date": "2026/12/24", "arches": {"aarch64": [2, 0], "x86_64": [22, 0]}}]}
+{"ref": "org.wizardchat.WizardChat", "stats": [{"date": "2026/12/23", "arches": {"x86_64": [2, 0]}}, {"date": "2026/12/24", "arches": {"aarch64": [2, 0], "x86_64": [22, 0]}}, {"date": "2026/12/25", "arches": {"aarch64": [2, 0], "x86_64": [12, 4]}}]}
